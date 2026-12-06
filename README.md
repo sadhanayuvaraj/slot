@@ -1,0 +1,159 @@
+# Ex03 Time Table
+## Date:6.12.2026
+
+## AIM
+To write a html webpage page to display your slot timetable.
+
+## ALGORITHM
+### STEP 1
+Create a Django-admin Interface.
+
+### STEP 2
+Create a static folder and inert HTML code.
+
+### STEP 3
+Create a simple table using ```<table>``` tag in html.
+
+### STEP 4
+Add header row using ```<th>``` tag.
+
+### STEP 5
+Add your timetable using ```<td>``` tag.
+
+### STEP 6
+Execute the program using runserver command.
+
+## PROGRAM
+```
+<html>
+    <head>
+        <title>Timetable</title>
+    </head>
+    <body bgcolor="white">
+        <center>
+            <h2><img src="/static/logo.png" width="780" height="100" align="center"></h2
+        </center>
+        <center>
+            <h3>Timetable:Revathi K</h3>
+        </center>
+        <table  cellpadding="9" cellspacing="9" border="8" bgcolor="white" align="center">
+            <tr bgcolor="lime">
+                <th bgcolor="cyan">Day/Time</th>
+                <th>Monday</th>
+                <th>Tuesday</th>
+                <th>Wednesday</th>
+                <th>Thursday</th>
+                <th>Friday</th>
+                <th>Saturday</th>
+           </tr>
+            <tr>
+                <th bgcolor="cyan">8.00-9.30</th>
+                <th bgcolor="blue">STATISTIC</th>
+                <th bgcolor="blue">CYBER</th>
+                <th bgcolor="blue">STATISTIC</th>
+                <th bgcolor="blue">CA</th>
+                <th bgcolor="blue">FREE</th>
+                <th bgcolor="blue">FREE</th>
+            </tr>
+            <tr>
+            <th bgcolor="cyan">9.45-11.15</th>
+                <th bgcolor="blue">FREE</th>
+                <th bgcolor="blue">CYBER</th>
+                <th bgcolor="blue">FREE</th>
+                <th bgcolor="blue">CYBER</th>
+                <th bgcolor="blue">FREE</th>
+                <th bgcolor="blue">CA</th>
+            </tr>
+            <tr>
+                <th bgcolor="cyan">11.30-12.15</th>
+                    <th bgcolor="purple">LUCH</th>
+                    <th bgcolor="purple">LUNCH</th>
+                    <th bgcolor="purple">MENTOR MEET</th>
+                    <th bgcolor="purple">LUNCH</th>
+                    <th bgcolor="purple">MENTOR MEET</th>
+                    <th bgcolor="purple">LUNCH</th>
+            </tr>
+            <tr>
+                <th bgcolor="cyan">12.15-1.00</th>
+                    <th bgcolor="purple">MENTOR MEET</th>
+                    <th bgcolor="purple">MENTOR MEET</th>
+                    <th bgcolor="purple">LUNCH</th>
+                    <th bgcolor="purple">MENTOR MEET</th>
+                    <th bgcolor="purple">LUNCH</th>
+                    <th bgcolor="purple">LUNCH</th>
+            </tr>
+            <tr><th bgcolor="cyan">1.15-2.45</th>
+                <th bgcolor="blue">FREE</th>
+                <th bgcolor="blue">DE</th>
+                <th bgcolor="blue">FREE</th>
+                <th bgcolor="blue">WEB</th>
+                <th bgcolor="blue">FREE</th>
+                <th bgcolor="blue">WEB</th>
+
+            </tr>
+            <tr>
+                <th bgcolor="cyan">3.00-4.30</th>
+                    <th bgcolor="blue">WEB</th>
+                    <th bgcolor="blue">FREE</th>
+                    <th bgcolor="blue">PYTHON</th>
+                    <th bgcolor="blue">FREE</th>
+                    <th bgcolor="blue">PYTHON</th>
+                    <th bgcolor="blue">BEEE</th>
+            </tr>
+            
+        </table>
+        <br><br>
+
+
+        <table cellpadding="5"cellspacing="8" border="6" align="center">
+            <tr bgcolor="brown">
+                <th>S. NO.</th>
+                <th>SUBJECT CODE</th>
+                <th align="center">SUBJECT NAME</th>
+            </tr>
+            <tr bgcolor="white">
+                <th>1.</th>
+                <th>19AI301</th>
+                <th>PYTHON PROGRAMMING(PYTHON)</th>
+            </tr>
+            <tr bgcolor="white">
+                <th>2.</th>
+                <th>19AI414</th>
+                <th>FUNDAMENTAL OF WEB APPLICATION(WEB)</th>
+            </tr>
+            <tr gcolor="white">
+                <th>3.</th>
+                <th>19EE260</th>
+                <th>BASIC ELECTRICAL AND ELECTONIC AND MEASUREMENT ENGNEERING(BEEE)</th>
+            </tr>
+            <tr>
+                <th>4.</th>
+                <th>19CS305</th>
+                <th>COMPUTER ARCHITECTURE(CA)</th>
+            </tr>
+            <tr bgcolor="white">
+                <th>5.</th>
+                <th>19CS418</th>
+                <th>CYBER LAW AND COMPLIANCE(CYBER)</th>
+            </tr>
+            <tr bgcolor="white">
+                <th>6.</th>
+                <th>19MA211</th>
+                <th>STATISTIC AND NUMERICAL METHOD(STATISTIC)</th>
+            </tr>
+            <tr bgcolor="white">
+                <th>7.</th>
+                <th>19EE404</th>
+                <th>DIGITAL ELECTRONIC(DE)</th>
+            </tr>
+        </table>
+    </body>
+</html>
+```
+## OUTPUT!
+<img width="882" height="762" alt="Screenshot 2026-12-06 151023" src="https://github.com/user-attachments/assets/4fa764e1-ad18-4a56-89c0-37a68da2ae12" />
+
+
+
+## RESULT
+The program for creating slot timetable using basic HTML tags is executed successfully.
